@@ -1,11 +1,11 @@
-boto3==1.43.121  # AWS S3 for django-storages
+boto3==1.44.13  # AWS S3 for django-storages
 Brotli==1.2.1  # Lets WhiteNoise precompress static files with brotli
 dj-database-url==3.1.2  # DATABASES setting for prod env
-Django==5.2.18
+Django==5.2.19
 django-bootstrap5==26.4
 django-extensions==4.1
 django-storages==1.14.6
-gunicorn==26.2.0
+gunicorn==27.0.1
 Pillow==13.0.0  # Needed by ImageField
 psycopg2-binary==2.9.13  # Postgres
 whitenoise==6.12.0  # Serves static files from the dyno
