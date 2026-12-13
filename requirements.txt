@@ -1,7 +1,7 @@
 boto3==1.44.13  # AWS S3 for django-storages
 Brotli==1.2.1  # Lets WhiteNoise precompress static files with brotli
 dj-database-url==3.1.2  # DATABASES setting for prod env
-Django==5.2.19
+Django==5.2.20
 django-bootstrap5==26.4
 django-extensions==4.1
 django-storages==1.14.6
